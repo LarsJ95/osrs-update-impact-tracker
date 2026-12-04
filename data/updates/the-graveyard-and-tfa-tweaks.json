@@ -1,0 +1,2714 @@
+{
+  "title": "The Graveyard and TFA Tweaks",
+  "date": "2026-12-01",
+  "updateTimestamp": 1796118541,
+  "collectedAt": "2026-12-04T07:27:18.478Z",
+  "topMovers": {
+    "after1h": [
+      {
+        "itemId": 1009,
+        "name": "Brass necklace",
+        "baselinePrice": 200,
+        "price": 404,
+        "deltaAbs": 205,
+        "deltaPct": 102.51,
+        "volume": 169
+      },
+      {
+        "itemId": 5458,
+        "name": "Onions(10)",
+        "baselinePrice": 687,
+        "price": 1310,
+        "deltaAbs": 623,
+        "deltaPct": 90.75,
+        "volume": 57
+      },
+      {
+        "itemId": 2171,
+        "name": "Gianne dough",
+        "baselinePrice": 30,
+        "price": 56,
+        "deltaAbs": 27,
+        "deltaPct": 89.83,
+        "volume": 197
+      },
+      {
+        "itemId": 5313,
+        "name": "Willow seed",
+        "baselinePrice": 32,
+        "price": 55,
+        "deltaAbs": 23,
+        "deltaPct": 73.02,
+        "volume": 63
+      },
+      {
+        "itemId": 1205,
+        "name": "Bronze dagger",
+        "baselinePrice": 52,
+        "price": 81,
+        "deltaAbs": 29,
+        "deltaPct": 54.81,
+        "volume": 2660
+      },
+      {
+        "itemId": 1191,
+        "name": "Iron kiteshield",
+        "baselinePrice": 47,
+        "price": 61,
+        "deltaAbs": 15,
+        "deltaPct": 31.18,
+        "volume": 57
+      },
+      {
+        "itemId": 1325,
+        "name": "Steel scimitar",
+        "baselinePrice": 152,
+        "price": 190,
+        "deltaAbs": 38,
+        "deltaPct": 25.08,
+        "volume": 66
+      },
+      {
+        "itemId": 845,
+        "name": "Oak longbow",
+        "baselinePrice": 37,
+        "price": 46,
+        "deltaAbs": 9,
+        "deltaPct": 22.97,
+        "volume": 1766
+      },
+      {
+        "itemId": 1351,
+        "name": "Bronze axe",
+        "baselinePrice": 84,
+        "price": 103,
+        "deltaAbs": 19,
+        "deltaPct": 22.75,
+        "volume": 884
+      },
+      {
+        "itemId": 1733,
+        "name": "Needle",
+        "baselinePrice": 70,
+        "price": 85,
+        "deltaAbs": 15,
+        "deltaPct": 21.58,
+        "volume": 94
+      },
+      {
+        "itemId": 2970,
+        "name": "Mort myre fungus",
+        "baselinePrice": 146,
+        "price": 177,
+        "deltaAbs": 31,
+        "deltaPct": 21.23,
+        "volume": 2526
+      },
+      {
+        "itemId": 31475,
+        "name": "Bolt of canvas",
+        "baselinePrice": 1231,
+        "price": 1487,
+        "deltaAbs": 256,
+        "deltaPct": 20.76,
+        "volume": 102
+      },
+      {
+        "itemId": 5298,
+        "name": "Avantoe seed",
+        "baselinePrice": 258,
+        "price": 309,
+        "deltaAbs": 52,
+        "deltaPct": 20,
+        "volume": 171
+      },
+      {
+        "itemId": 24957,
+        "name": "Khazard teleport (tablet)",
+        "baselinePrice": 752,
+        "price": 899,
+        "deltaAbs": 147,
+        "deltaPct": 19.48,
+        "volume": 159
+      },
+      {
+        "itemId": 3105,
+        "name": "Climbing boots",
+        "baselinePrice": 617,
+        "price": 730,
+        "deltaAbs": 114,
+        "deltaPct": 18.41,
+        "volume": 223
+      },
+      {
+        "itemId": 5285,
+        "name": "Orange tree seed",
+        "baselinePrice": 34,
+        "price": 40,
+        "deltaAbs": 6,
+        "deltaPct": 16.18,
+        "volume": 279
+      },
+      {
+        "itemId": 66,
+        "name": "Yew longbow (u)",
+        "baselinePrice": 195,
+        "price": 225,
+        "deltaAbs": 31,
+        "deltaPct": 15.68,
+        "volume": 4402
+      },
+      {
+        "itemId": 5293,
+        "name": "Tarromin seed",
+        "baselinePrice": 27,
+        "price": 31,
+        "deltaAbs": 4,
+        "deltaPct": 14.81,
+        "volume": 492
+      },
+      {
+        "itemId": 1725,
+        "name": "Amulet of strength",
+        "baselinePrice": 1516,
+        "price": 1733,
+        "deltaAbs": 217,
+        "deltaPct": 14.28,
+        "volume": 133
+      },
+      {
+        "itemId": 5321,
+        "name": "Watermelon seed",
+        "baselinePrice": 84,
+        "price": 96,
+        "deltaAbs": 12,
+        "deltaPct": 13.69,
+        "volume": 789
+      },
+      {
+        "itemId": 5312,
+        "name": "Acorn",
+        "baselinePrice": 41,
+        "price": 47,
+        "deltaAbs": 6,
+        "deltaPct": 13.41,
+        "volume": 1037
+      },
+      {
+        "itemId": 20238,
+        "name": "Charge dragonstone jewellery scroll",
+        "baselinePrice": 133,
+        "price": 150,
+        "deltaAbs": 17,
+        "deltaPct": 12.83,
+        "volume": 158
+      },
+      {
+        "itemId": 1729,
+        "name": "Amulet of defence",
+        "baselinePrice": 938,
+        "price": 1050,
+        "deltaAbs": 112,
+        "deltaPct": 11.94,
+        "volume": 136
+      },
+      {
+        "itemId": 9144,
+        "name": "Runite bolts",
+        "baselinePrice": 60,
+        "price": 67,
+        "deltaAbs": 7,
+        "deltaPct": 11.67,
+        "volume": 22685
+      },
+      {
+        "itemId": 1169,
+        "name": "Coif",
+        "baselinePrice": 69,
+        "price": 77,
+        "deltaAbs": 8,
+        "deltaPct": 11.59,
+        "volume": 84
+      },
+      {
+        "itemId": 3010,
+        "name": "Energy potion(3)",
+        "baselinePrice": 73,
+        "price": 80,
+        "deltaAbs": 7,
+        "deltaPct": 9.66,
+        "volume": 99
+      },
+      {
+        "itemId": 2349,
+        "name": "Bronze bar",
+        "baselinePrice": 79,
+        "price": 86,
+        "deltaAbs": 7,
+        "deltaPct": 8.92,
+        "volume": 7341
+      },
+      {
+        "itemId": 53,
+        "name": "Headless arrow",
+        "baselinePrice": 12,
+        "price": 13,
+        "deltaAbs": 1,
+        "deltaPct": 8.7,
+        "volume": 252835
+      },
+      {
+        "itemId": 567,
+        "name": "Unpowered orb",
+        "baselinePrice": 35,
+        "price": 38,
+        "deltaAbs": 3,
+        "deltaPct": 8.57,
+        "volume": 20751
+      },
+      {
+        "itemId": 5303,
+        "name": "Dwarf weed seed",
+        "baselinePrice": 589,
+        "price": 637,
+        "deltaAbs": 48,
+        "deltaPct": 8.06,
+        "volume": 445
+      },
+      {
+        "itemId": 1095,
+        "name": "Leather chaps",
+        "baselinePrice": 13,
+        "price": 14,
+        "deltaAbs": 1,
+        "deltaPct": 8,
+        "volume": 53
+      },
+      {
+        "itemId": 379,
+        "name": "Lobster",
+        "baselinePrice": 83,
+        "price": 90,
+        "deltaAbs": 7,
+        "deltaPct": 7.83,
+        "volume": 3852
+      },
+      {
+        "itemId": 1355,
+        "name": "Mithril axe",
+        "baselinePrice": 148,
+        "price": 160,
+        "deltaAbs": 12,
+        "deltaPct": 7.77,
+        "volume": 105
+      },
+      {
+        "itemId": 33625,
+        "name": "Item 33625",
+        "baselinePrice": 907,
+        "price": 972,
+        "deltaAbs": 65,
+        "deltaPct": 7.11,
+        "volume": 577
+      },
+      {
+        "itemId": 1917,
+        "name": "Beer",
+        "baselinePrice": 82,
+        "price": 87,
+        "deltaAbs": 6,
+        "deltaPct": 6.75,
+        "volume": 344
+      },
+      {
+        "itemId": 24615,
+        "name": "Blighted teleport spell sack",
+        "baselinePrice": 75,
+        "price": 80,
+        "deltaAbs": 5,
+        "deltaPct": 6.71,
+        "volume": 9427
+      },
+      {
+        "itemId": 863,
+        "name": "Iron knife",
+        "baselinePrice": 38,
+        "price": 40,
+        "deltaAbs": 3,
+        "deltaPct": 6.67,
+        "volume": 4625
+      },
+      {
+        "itemId": 1933,
+        "name": "Pot of flour",
+        "baselinePrice": 76,
+        "price": 81,
+        "deltaAbs": 5,
+        "deltaPct": 6.62,
+        "volume": 2923
+      },
+      {
+        "itemId": 5299,
+        "name": "Kwuarm seed",
+        "baselinePrice": 858,
+        "price": 915,
+        "deltaAbs": 57,
+        "deltaPct": 6.59,
+        "volume": 596
+      },
+      {
+        "itemId": 31912,
+        "name": "Adamant cannonball",
+        "baselinePrice": 279,
+        "price": 297,
+        "deltaAbs": 18,
+        "deltaPct": 6.46,
+        "volume": 14928
+      },
+      {
+        "itemId": 1119,
+        "name": "Steel platebody",
+        "baselinePrice": 952,
+        "price": 1012,
+        "deltaAbs": 60,
+        "deltaPct": 6.31,
+        "volume": 635
+      },
+      {
+        "itemId": 21257,
+        "name": "Slayer's enchantment",
+        "baselinePrice": 637,
+        "price": 675,
+        "deltaAbs": 39,
+        "deltaPct": 6.05,
+        "volume": 400
+      },
+      {
+        "itemId": 946,
+        "name": "Knife",
+        "baselinePrice": 84,
+        "price": 89,
+        "deltaAbs": 5,
+        "deltaPct": 5.99,
+        "volume": 184
+      },
+      {
+        "itemId": 43,
+        "name": "Adamant arrowtips",
+        "baselinePrice": 101,
+        "price": 107,
+        "deltaAbs": 6,
+        "deltaPct": 5.94,
+        "volume": 11443
+      },
+      {
+        "itemId": 171,
+        "name": "Ranging potion(2)",
+        "baselinePrice": 753,
+        "price": 797,
+        "deltaAbs": 45,
+        "deltaPct": 5.91,
+        "volume": 72
+      },
+      {
+        "itemId": 11090,
+        "name": "Phoenix necklace",
+        "baselinePrice": 1891,
+        "price": 2002,
+        "deltaAbs": 111,
+        "deltaPct": 5.84,
+        "volume": 448
+      },
+      {
+        "itemId": 31647,
+        "name": "Extended stamina potion(1)",
+        "baselinePrice": 1452,
+        "price": 1536,
+        "deltaAbs": 84,
+        "deltaPct": 5.79,
+        "volume": 253
+      },
+      {
+        "itemId": 7060,
+        "name": "Tuna potato",
+        "baselinePrice": 1129,
+        "price": 1193,
+        "deltaAbs": 64,
+        "deltaPct": 5.62,
+        "volume": 59
+      },
+      {
+        "itemId": 8780,
+        "name": "Teak plank",
+        "baselinePrice": 845,
+        "price": 890,
+        "deltaAbs": 46,
+        "deltaPct": 5.39,
+        "volume": 17187
+      },
+      {
+        "itemId": 6333,
+        "name": "Teak logs",
+        "baselinePrice": 86,
+        "price": 90,
+        "deltaAbs": 5,
+        "deltaPct": 5.26,
+        "volume": 1494
+      },
+      {
+        "itemId": 1203,
+        "name": "Iron dagger",
+        "baselinePrice": 120,
+        "price": 40,
+        "deltaAbs": -80,
+        "deltaPct": -67.08,
+        "volume": 91
+      },
+      {
+        "itemId": 1823,
+        "name": "Waterskin(4)",
+        "baselinePrice": 221,
+        "price": 138,
+        "deltaAbs": -83,
+        "deltaPct": -37.64,
+        "volume": 63
+      },
+      {
+        "itemId": 5986,
+        "name": "Sweetcorn",
+        "baselinePrice": 68,
+        "price": 49,
+        "deltaAbs": -19,
+        "deltaPct": -28.15,
+        "volume": 309
+      },
+      {
+        "itemId": 843,
+        "name": "Oak shortbow",
+        "baselinePrice": 24,
+        "price": 18,
+        "deltaAbs": -6,
+        "deltaPct": -27.08,
+        "volume": 243
+      },
+      {
+        "itemId": 10147,
+        "name": "Red salamander",
+        "baselinePrice": 61,
+        "price": 46,
+        "deltaAbs": -15,
+        "deltaPct": -25.41,
+        "volume": 67
+      },
+      {
+        "itemId": 303,
+        "name": "Small fishing net",
+        "baselinePrice": 138,
+        "price": 112,
+        "deltaAbs": -26,
+        "deltaPct": -19.2,
+        "volume": 67
+      },
+      {
+        "itemId": 7331,
+        "name": "Blue firelighter",
+        "baselinePrice": 89,
+        "price": 72,
+        "deltaAbs": -17,
+        "deltaPct": -19.1,
+        "volume": 334
+      },
+      {
+        "itemId": 12780,
+        "name": "Lassar teleport (tablet)",
+        "baselinePrice": 1446,
+        "price": 1179,
+        "deltaAbs": -266,
+        "deltaPct": -18.44,
+        "volume": 109
+      },
+      {
+        "itemId": 805,
+        "name": "Rune thrownaxe",
+        "baselinePrice": 195,
+        "price": 160,
+        "deltaAbs": -34,
+        "deltaPct": -17.74,
+        "volume": 163
+      },
+      {
+        "itemId": 5100,
+        "name": "Limpwurt seed",
+        "baselinePrice": 18,
+        "price": 15,
+        "deltaAbs": -3,
+        "deltaPct": -17.14,
+        "volume": 2303
+      },
+      {
+        "itemId": 1609,
+        "name": "Opal",
+        "baselinePrice": 176,
+        "price": 153,
+        "deltaAbs": -23,
+        "deltaPct": -13.11,
+        "volume": 144
+      },
+      {
+        "itemId": 201,
+        "name": "Grimy marrentill",
+        "baselinePrice": 166,
+        "price": 145,
+        "deltaAbs": -21,
+        "deltaPct": -12.69,
+        "volume": 459
+      },
+      {
+        "itemId": 8790,
+        "name": "Bolt of cloth",
+        "baselinePrice": 490,
+        "price": 430,
+        "deltaAbs": -59,
+        "deltaPct": -12.16,
+        "volume": 72
+      },
+      {
+        "itemId": 9142,
+        "name": "Mithril bolts",
+        "baselinePrice": 21,
+        "price": 19,
+        "deltaAbs": -2,
+        "deltaPct": -11.9,
+        "volume": 11593
+      },
+      {
+        "itemId": 1139,
+        "name": "Bronze med helm",
+        "baselinePrice": 45,
+        "price": 40,
+        "deltaAbs": -5,
+        "deltaPct": -11.11,
+        "volume": 133
+      },
+      {
+        "itemId": 22929,
+        "name": "Dragonfruit",
+        "baselinePrice": 633,
+        "price": 563,
+        "deltaAbs": -70,
+        "deltaPct": -11.07,
+        "volume": 1451
+      },
+      {
+        "itemId": 5372,
+        "name": "Maple sapling",
+        "baselinePrice": 3789,
+        "price": 3385,
+        "deltaAbs": -404,
+        "deltaPct": -10.66,
+        "volume": 615
+      },
+      {
+        "itemId": 3420,
+        "name": "Limestone brick",
+        "baselinePrice": 483,
+        "price": 432,
+        "deltaAbs": -51,
+        "deltaPct": -10.56,
+        "volume": 194
+      },
+      {
+        "itemId": 251,
+        "name": "Marrentill",
+        "baselinePrice": 223,
+        "price": 200,
+        "deltaAbs": -22,
+        "deltaPct": -10.11,
+        "volume": 125
+      },
+      {
+        "itemId": 95,
+        "name": "Tarromin potion (unf)",
+        "baselinePrice": 466,
+        "price": 421,
+        "deltaAbs": -44,
+        "deltaPct": -9.56,
+        "volume": 1021
+      },
+      {
+        "itemId": 534,
+        "name": "Babydragon bones",
+        "baselinePrice": 1193,
+        "price": 1081,
+        "deltaAbs": -112,
+        "deltaPct": -9.39,
+        "volume": 812
+      },
+      {
+        "itemId": 12408,
+        "name": "Piscatoris teleport",
+        "baselinePrice": 4267,
+        "price": 3872,
+        "deltaAbs": -394,
+        "deltaPct": -9.25,
+        "volume": 52
+      },
+      {
+        "itemId": 6055,
+        "name": "Weeds",
+        "baselinePrice": 194,
+        "price": 178,
+        "deltaAbs": -16,
+        "deltaPct": -8.51,
+        "volume": 1809
+      },
+      {
+        "itemId": 1129,
+        "name": "Leather body",
+        "baselinePrice": 25,
+        "price": 23,
+        "deltaAbs": -2,
+        "deltaPct": -8.16,
+        "volume": 223
+      },
+      {
+        "itemId": 2866,
+        "name": "Ogre arrow",
+        "baselinePrice": 147,
+        "price": 136,
+        "deltaAbs": -10,
+        "deltaPct": -7.17,
+        "volume": 376
+      },
+      {
+        "itemId": 1539,
+        "name": "Steel nails",
+        "baselinePrice": 22,
+        "price": 21,
+        "deltaAbs": -1,
+        "deltaPct": -6.82,
+        "volume": 175417
+      },
+      {
+        "itemId": 11229,
+        "name": "Dragon arrow(p++)",
+        "baselinePrice": 3134,
+        "price": 2927,
+        "deltaAbs": -207,
+        "deltaPct": -6.61,
+        "volume": 118
+      },
+      {
+        "itemId": 21504,
+        "name": "Giant seaweed",
+        "baselinePrice": 38,
+        "price": 36,
+        "deltaAbs": -2,
+        "deltaPct": -6.58,
+        "volume": 3098
+      },
+      {
+        "itemId": 41,
+        "name": "Steel arrowtips",
+        "baselinePrice": 31,
+        "price": 29,
+        "deltaAbs": -2,
+        "deltaPct": -6.56,
+        "volume": 16154
+      },
+      {
+        "itemId": 21480,
+        "name": "Mahogany sapling",
+        "baselinePrice": 812,
+        "price": 760,
+        "deltaAbs": -52,
+        "deltaPct": -6.41,
+        "volume": 372
+      },
+      {
+        "itemId": 2491,
+        "name": "Black d'hide vambraces",
+        "baselinePrice": 2193,
+        "price": 2056,
+        "deltaAbs": -137,
+        "deltaPct": -6.25,
+        "volume": 151
+      },
+      {
+        "itemId": 329,
+        "name": "Salmon",
+        "baselinePrice": 34,
+        "price": 32,
+        "deltaAbs": -2,
+        "deltaPct": -5.97,
+        "volume": 4472
+      },
+      {
+        "itemId": 1712,
+        "name": "Amulet of glory(4)",
+        "baselinePrice": 12149,
+        "price": 11425,
+        "deltaAbs": -724,
+        "deltaPct": -5.96,
+        "volume": 55
+      },
+      {
+        "itemId": 1777,
+        "name": "Bow string",
+        "baselinePrice": 148,
+        "price": 139,
+        "deltaAbs": -8,
+        "deltaPct": -5.76,
+        "volume": 45665
+      },
+      {
+        "itemId": 12410,
+        "name": "Iorwerth camp teleport",
+        "baselinePrice": 6420,
+        "price": 6051,
+        "deltaAbs": -369,
+        "deltaPct": -5.76,
+        "volume": 231
+      },
+      {
+        "itemId": 987,
+        "name": "Loop half of key",
+        "baselinePrice": 9576,
+        "price": 9044,
+        "deltaAbs": -532,
+        "deltaPct": -5.56,
+        "volume": 98
+      },
+      {
+        "itemId": 24585,
+        "name": "Looting bag note",
+        "baselinePrice": 82015,
+        "price": 77475,
+        "deltaAbs": -4539,
+        "deltaPct": -5.53,
+        "volume": 114
+      },
+      {
+        "itemId": 857,
+        "name": "Yew shortbow",
+        "baselinePrice": 311,
+        "price": 294,
+        "deltaAbs": -17,
+        "deltaPct": -5.47,
+        "volume": 4399
+      },
+      {
+        "itemId": 3101,
+        "name": "Rune claws",
+        "baselinePrice": 7508,
+        "price": 7098,
+        "deltaAbs": -410,
+        "deltaPct": -5.47,
+        "volume": 88
+      },
+      {
+        "itemId": 5970,
+        "name": "Curry leaf",
+        "baselinePrice": 50,
+        "price": 47,
+        "deltaAbs": -2,
+        "deltaPct": -5.05,
+        "volume": 103
+      },
+      {
+        "itemId": 199,
+        "name": "Grimy guam leaf",
+        "baselinePrice": 329,
+        "price": 313,
+        "deltaAbs": -16,
+        "deltaPct": -5.02,
+        "volume": 3117
+      },
+      {
+        "itemId": 22461,
+        "name": "Bastion potion(4)",
+        "baselinePrice": 14597,
+        "price": 13872,
+        "deltaAbs": -725,
+        "deltaPct": -4.97,
+        "volume": 1266
+      },
+      {
+        "itemId": 2497,
+        "name": "Black d'hide chaps",
+        "baselinePrice": 3605,
+        "price": 3435,
+        "deltaAbs": -170,
+        "deltaPct": -4.72,
+        "volume": 241
+      },
+      {
+        "itemId": 24613,
+        "name": "Blighted entangle sack",
+        "baselinePrice": 44,
+        "price": 42,
+        "deltaAbs": -2,
+        "deltaPct": -4.6,
+        "volume": 12373
+      },
+      {
+        "itemId": 24592,
+        "name": "Blighted anglerfish",
+        "baselinePrice": 66,
+        "price": 63,
+        "deltaAbs": -3,
+        "deltaPct": -4.58,
+        "volume": 40880
+      },
+      {
+        "itemId": 29307,
+        "name": "Quetzal feed",
+        "baselinePrice": 2233,
+        "price": 2132,
+        "deltaAbs": -101,
+        "deltaPct": -4.55,
+        "volume": 190
+      },
+      {
+        "itemId": 847,
+        "name": "Willow longbow",
+        "baselinePrice": 112,
+        "price": 107,
+        "deltaAbs": -5,
+        "deltaPct": -4.46,
+        "volume": 3732
+      },
+      {
+        "itemId": 8794,
+        "name": "Saw",
+        "baselinePrice": 389,
+        "price": 373,
+        "deltaAbs": -16,
+        "deltaPct": -4.24,
+        "volume": 52
+      },
+      {
+        "itemId": 12779,
+        "name": "Kharyrll teleport (tablet)",
+        "baselinePrice": 1401,
+        "price": 1342,
+        "deltaAbs": -58,
+        "deltaPct": -4.18,
+        "volume": 149
+      },
+      {
+        "itemId": 1109,
+        "name": "Mithril chainbody",
+        "baselinePrice": 986,
+        "price": 946,
+        "deltaAbs": -40,
+        "deltaPct": -4.06,
+        "volume": 64
+      }
+    ],
+    "after6h": [
+      {
+        "itemId": 353,
+        "name": "Raw mackerel",
+        "baselinePrice": 24,
+        "price": 87,
+        "deltaAbs": 63,
+        "deltaPct": 262.5,
+        "volume": 4038
+      },
+      {
+        "itemId": 1109,
+        "name": "Mithril chainbody",
+        "baselinePrice": 986,
+        "price": 3065,
+        "deltaAbs": 2079,
+        "deltaPct": 210.8,
+        "volume": 165
+      },
+      {
+        "itemId": 6322,
+        "name": "Snakeskin body",
+        "baselinePrice": 423,
+        "price": 1256,
+        "deltaAbs": 833,
+        "deltaPct": 196.93,
+        "volume": 88
+      },
+      {
+        "itemId": 1307,
+        "name": "Bronze 2h sword",
+        "baselinePrice": 102,
+        "price": 268,
+        "deltaAbs": 166,
+        "deltaPct": 163.55,
+        "volume": 66
+      },
+      {
+        "itemId": 1323,
+        "name": "Iron scimitar",
+        "baselinePrice": 84,
+        "price": 192,
+        "deltaAbs": 108,
+        "deltaPct": 128.57,
+        "volume": 222
+      },
+      {
+        "itemId": 2171,
+        "name": "Gianne dough",
+        "baselinePrice": 30,
+        "price": 56,
+        "deltaAbs": 27,
+        "deltaPct": 89.83,
+        "volume": 393
+      },
+      {
+        "itemId": 6328,
+        "name": "Snakeskin boots",
+        "baselinePrice": 188,
+        "price": 329,
+        "deltaAbs": 141,
+        "deltaPct": 75,
+        "volume": 459
+      },
+      {
+        "itemId": 1159,
+        "name": "Mithril full helm",
+        "baselinePrice": 665,
+        "price": 1153,
+        "deltaAbs": 488,
+        "deltaPct": 73.31,
+        "volume": 70
+      },
+      {
+        "itemId": 7329,
+        "name": "Red firelighter",
+        "baselinePrice": 69,
+        "price": 101,
+        "deltaAbs": 32,
+        "deltaPct": 45.65,
+        "volume": 545
+      },
+      {
+        "itemId": 1217,
+        "name": "Black dagger",
+        "baselinePrice": 152,
+        "price": 220,
+        "deltaAbs": 68,
+        "deltaPct": 44.74,
+        "volume": 762
+      },
+      {
+        "itemId": 843,
+        "name": "Oak shortbow",
+        "baselinePrice": 24,
+        "price": 34,
+        "deltaAbs": 10,
+        "deltaPct": 41.67,
+        "volume": 57
+      },
+      {
+        "itemId": 1189,
+        "name": "Bronze kiteshield",
+        "baselinePrice": 53,
+        "price": 75,
+        "deltaAbs": 22,
+        "deltaPct": 40.57,
+        "volume": 161
+      },
+      {
+        "itemId": 845,
+        "name": "Oak longbow",
+        "baselinePrice": 37,
+        "price": 51,
+        "deltaAbs": 14,
+        "deltaPct": 37.84,
+        "volume": 51
+      },
+      {
+        "itemId": 1205,
+        "name": "Bronze dagger",
+        "baselinePrice": 52,
+        "price": 71,
+        "deltaAbs": 19,
+        "deltaPct": 36.54,
+        "volume": 1043
+      },
+      {
+        "itemId": 5313,
+        "name": "Willow seed",
+        "baselinePrice": 32,
+        "price": 43,
+        "deltaAbs": 12,
+        "deltaPct": 36.51,
+        "volume": 2152
+      },
+      {
+        "itemId": 948,
+        "name": "Bear fur",
+        "baselinePrice": 107,
+        "price": 144,
+        "deltaAbs": 37,
+        "deltaPct": 34.11,
+        "volume": 118
+      },
+      {
+        "itemId": 7159,
+        "name": "Insulated boots",
+        "baselinePrice": 700,
+        "price": 937,
+        "deltaAbs": 237,
+        "deltaPct": 33.86,
+        "volume": 77
+      },
+      {
+        "itemId": 5500,
+        "name": "Pineapple sapling",
+        "baselinePrice": 232,
+        "price": 300,
+        "deltaAbs": 68,
+        "deltaPct": 29.37,
+        "volume": 353
+      },
+      {
+        "itemId": 1345,
+        "name": "Adamant warhammer",
+        "baselinePrice": 2375,
+        "price": 3068,
+        "deltaAbs": 693,
+        "deltaPct": 29.18,
+        "volume": 458
+      },
+      {
+        "itemId": 23745,
+        "name": "Divine magic potion(4)",
+        "baselinePrice": 4228,
+        "price": 5405,
+        "deltaAbs": 1178,
+        "deltaPct": 27.85,
+        "volume": 188
+      },
+      {
+        "itemId": 13387,
+        "name": "Xerician top",
+        "baselinePrice": 3119,
+        "price": 3958,
+        "deltaAbs": 840,
+        "deltaPct": 26.92,
+        "volume": 184
+      },
+      {
+        "itemId": 4161,
+        "name": "Bag of salt",
+        "baselinePrice": 23,
+        "price": 29,
+        "deltaAbs": 6,
+        "deltaPct": 26.67,
+        "volume": 2471
+      },
+      {
+        "itemId": 68,
+        "name": "Yew shortbow (u)",
+        "baselinePrice": 115,
+        "price": 144,
+        "deltaAbs": 29,
+        "deltaPct": 25.33,
+        "volume": 3967
+      },
+      {
+        "itemId": 5294,
+        "name": "Harralander seed",
+        "baselinePrice": 39,
+        "price": 49,
+        "deltaAbs": 10,
+        "deltaPct": 24.36,
+        "volume": 388
+      },
+      {
+        "itemId": 4627,
+        "name": "Bandit's brew",
+        "baselinePrice": 1725,
+        "price": 2113,
+        "deltaAbs": 389,
+        "deltaPct": 22.53,
+        "volume": 72
+      },
+      {
+        "itemId": 1191,
+        "name": "Iron kiteshield",
+        "baselinePrice": 47,
+        "price": 57,
+        "deltaAbs": 10,
+        "deltaPct": 21.51,
+        "volume": 96
+      },
+      {
+        "itemId": 4699,
+        "name": "Lava rune",
+        "baselinePrice": 40,
+        "price": 48,
+        "deltaAbs": 8,
+        "deltaPct": 20.25,
+        "volume": 130906
+      },
+      {
+        "itemId": 946,
+        "name": "Knife",
+        "baselinePrice": 84,
+        "price": 100,
+        "deltaAbs": 17,
+        "deltaPct": 19.76,
+        "volume": 363
+      },
+      {
+        "itemId": 5386,
+        "name": "Apples(5)",
+        "baselinePrice": 774,
+        "price": 923,
+        "deltaAbs": 150,
+        "deltaPct": 19.33,
+        "volume": 691
+      },
+      {
+        "itemId": 1933,
+        "name": "Pot of flour",
+        "baselinePrice": 76,
+        "price": 90,
+        "deltaAbs": 15,
+        "deltaPct": 19.21,
+        "volume": 1010
+      },
+      {
+        "itemId": 567,
+        "name": "Unpowered orb",
+        "baselinePrice": 35,
+        "price": 42,
+        "deltaAbs": 7,
+        "deltaPct": 18.57,
+        "volume": 38043
+      },
+      {
+        "itemId": 2142,
+        "name": "Cooked meat",
+        "baselinePrice": 44,
+        "price": 52,
+        "deltaAbs": 8,
+        "deltaPct": 18.39,
+        "volume": 58
+      },
+      {
+        "itemId": 32904,
+        "name": "Camphor logs",
+        "baselinePrice": 273,
+        "price": 323,
+        "deltaAbs": 50,
+        "deltaPct": 18.35,
+        "volume": 9757
+      },
+      {
+        "itemId": 34631,
+        "name": "Item 34631",
+        "baselinePrice": 750,
+        "price": 887,
+        "deltaAbs": 137,
+        "deltaPct": 18.27,
+        "volume": 65
+      },
+      {
+        "itemId": 12697,
+        "name": "Super combat potion(3)",
+        "baselinePrice": 8312,
+        "price": 9804,
+        "deltaAbs": 1492,
+        "deltaPct": 17.94,
+        "volume": 335
+      },
+      {
+        "itemId": 1955,
+        "name": "Cooking apple",
+        "baselinePrice": 34,
+        "price": 40,
+        "deltaAbs": 6,
+        "deltaPct": 17.91,
+        "volume": 13787
+      },
+      {
+        "itemId": 24957,
+        "name": "Khazard teleport (tablet)",
+        "baselinePrice": 752,
+        "price": 887,
+        "deltaAbs": 135,
+        "deltaPct": 17.89,
+        "volume": 215
+      },
+      {
+        "itemId": 9144,
+        "name": "Runite bolts",
+        "baselinePrice": 60,
+        "price": 71,
+        "deltaAbs": 11,
+        "deltaPct": 17.5,
+        "volume": 108085
+      },
+      {
+        "itemId": 1077,
+        "name": "Black platelegs",
+        "baselinePrice": 1017,
+        "price": 1190,
+        "deltaAbs": 174,
+        "deltaPct": 17.07,
+        "volume": 61
+      },
+      {
+        "itemId": 31502,
+        "name": "Camphor sapling",
+        "baselinePrice": 5365,
+        "price": 6230,
+        "deltaAbs": 865,
+        "deltaPct": 16.11,
+        "volume": 89
+      },
+      {
+        "itemId": 1733,
+        "name": "Needle",
+        "baselinePrice": 70,
+        "price": 81,
+        "deltaAbs": 11,
+        "deltaPct": 15.83,
+        "volume": 417
+      },
+      {
+        "itemId": 2301,
+        "name": "Pineapple pizza",
+        "baselinePrice": 780,
+        "price": 903,
+        "deltaAbs": 123,
+        "deltaPct": 15.77,
+        "volume": 190
+      },
+      {
+        "itemId": 3138,
+        "name": "Potato cactus",
+        "baselinePrice": 40,
+        "price": 46,
+        "deltaAbs": 6,
+        "deltaPct": 15,
+        "volume": 13808
+      },
+      {
+        "itemId": 5297,
+        "name": "Irit seed",
+        "baselinePrice": 91,
+        "price": 104,
+        "deltaAbs": 14,
+        "deltaPct": 14.92,
+        "volume": 454
+      },
+      {
+        "itemId": 327,
+        "name": "Raw sardine",
+        "baselinePrice": 24,
+        "price": 28,
+        "deltaAbs": 4,
+        "deltaPct": 14.58,
+        "volume": 1657
+      },
+      {
+        "itemId": 1355,
+        "name": "Mithril axe",
+        "baselinePrice": 148,
+        "price": 169,
+        "deltaAbs": 21,
+        "deltaPct": 14.19,
+        "volume": 118
+      },
+      {
+        "itemId": 171,
+        "name": "Ranging potion(2)",
+        "baselinePrice": 753,
+        "price": 858,
+        "deltaAbs": 106,
+        "deltaPct": 14.02,
+        "volume": 238
+      },
+      {
+        "itemId": 9998,
+        "name": "Hunter potion(4)",
+        "baselinePrice": 285,
+        "price": 324,
+        "deltaAbs": 39,
+        "deltaPct": 13.68,
+        "volume": 156
+      },
+      {
+        "itemId": 12779,
+        "name": "Kharyrll teleport (tablet)",
+        "baselinePrice": 1401,
+        "price": 1590,
+        "deltaAbs": 189,
+        "deltaPct": 13.5,
+        "volume": 179
+      },
+      {
+        "itemId": 2007,
+        "name": "Spice",
+        "baselinePrice": 61,
+        "price": 69,
+        "deltaAbs": 8,
+        "deltaPct": 13.22,
+        "volume": 3101
+      },
+      {
+        "itemId": 1351,
+        "name": "Bronze axe",
+        "baselinePrice": 84,
+        "price": 27,
+        "deltaAbs": -57,
+        "deltaPct": -68.26,
+        "volume": 1336
+      },
+      {
+        "itemId": 21545,
+        "name": "Pyrophosphite",
+        "baselinePrice": 286,
+        "price": 101,
+        "deltaAbs": -185,
+        "deltaPct": -64.86,
+        "volume": 1711
+      },
+      {
+        "itemId": 1173,
+        "name": "Bronze sq shield",
+        "baselinePrice": 90,
+        "price": 36,
+        "deltaAbs": -54,
+        "deltaPct": -60.56,
+        "volume": 632
+      },
+      {
+        "itemId": 1203,
+        "name": "Iron dagger",
+        "baselinePrice": 120,
+        "price": 53,
+        "deltaAbs": -67,
+        "deltaPct": -55.83,
+        "volume": 456
+      },
+      {
+        "itemId": 1153,
+        "name": "Iron full helm",
+        "baselinePrice": 29,
+        "price": 14,
+        "deltaAbs": -15,
+        "deltaPct": -53.45,
+        "volume": 86
+      },
+      {
+        "itemId": 5287,
+        "name": "Pineapple seed",
+        "baselinePrice": 129,
+        "price": 63,
+        "deltaAbs": -66,
+        "deltaPct": -51.16,
+        "volume": 480
+      },
+      {
+        "itemId": 1337,
+        "name": "Bronze warhammer",
+        "baselinePrice": 70,
+        "price": 35,
+        "deltaAbs": -35,
+        "deltaPct": -50.71,
+        "volume": 458
+      },
+      {
+        "itemId": 849,
+        "name": "Willow shortbow",
+        "baselinePrice": 132,
+        "price": 67,
+        "deltaAbs": -65,
+        "deltaPct": -49.24,
+        "volume": 437
+      },
+      {
+        "itemId": 1075,
+        "name": "Bronze platelegs",
+        "baselinePrice": 62,
+        "price": 34,
+        "deltaAbs": -28,
+        "deltaPct": -45.53,
+        "volume": 134
+      },
+      {
+        "itemId": 1101,
+        "name": "Iron chainbody",
+        "baselinePrice": 115,
+        "price": 64,
+        "deltaAbs": -51,
+        "deltaPct": -44.54,
+        "volume": 78
+      },
+      {
+        "itemId": 1117,
+        "name": "Bronze platebody",
+        "baselinePrice": 109,
+        "price": 62,
+        "deltaAbs": -47,
+        "deltaPct": -43.58,
+        "volume": 455
+      },
+      {
+        "itemId": 1267,
+        "name": "Iron pickaxe",
+        "baselinePrice": 255,
+        "price": 148,
+        "deltaAbs": -107,
+        "deltaPct": -42.04,
+        "volume": 94
+      },
+      {
+        "itemId": 1059,
+        "name": "Leather gloves",
+        "baselinePrice": 11,
+        "price": 7,
+        "deltaAbs": -4,
+        "deltaPct": -40.91,
+        "volume": 625
+      },
+      {
+        "itemId": 1325,
+        "name": "Steel scimitar",
+        "baselinePrice": 152,
+        "price": 94,
+        "deltaAbs": -58,
+        "deltaPct": -38.28,
+        "volume": 99
+      },
+      {
+        "itemId": 1103,
+        "name": "Bronze chainbody",
+        "baselinePrice": 54,
+        "price": 36,
+        "deltaAbs": -18,
+        "deltaPct": -33.64,
+        "volume": 129
+      },
+      {
+        "itemId": 6004,
+        "name": "Mushroom",
+        "baselinePrice": 234,
+        "price": 157,
+        "deltaAbs": -77,
+        "deltaPct": -33.12,
+        "volume": 836
+      },
+      {
+        "itemId": 10115,
+        "name": "Dark kebbit fur",
+        "baselinePrice": 90,
+        "price": 62,
+        "deltaAbs": -28,
+        "deltaPct": -31.28,
+        "volume": 71
+      },
+      {
+        "itemId": 341,
+        "name": "Raw cod",
+        "baselinePrice": 190,
+        "price": 132,
+        "deltaAbs": -57,
+        "deltaPct": -30.34,
+        "volume": 1768
+      },
+      {
+        "itemId": 753,
+        "name": "Cadava berries",
+        "baselinePrice": 190,
+        "price": 132,
+        "deltaAbs": -57,
+        "deltaPct": -30.34,
+        "volume": 4366
+      },
+      {
+        "itemId": 839,
+        "name": "Longbow",
+        "baselinePrice": 23,
+        "price": 16,
+        "deltaAbs": -6,
+        "deltaPct": -28.89,
+        "volume": 4909
+      },
+      {
+        "itemId": 1339,
+        "name": "Steel warhammer",
+        "baselinePrice": 186,
+        "price": 139,
+        "deltaAbs": -47,
+        "deltaPct": -25.27,
+        "volume": 213
+      },
+      {
+        "itemId": 1718,
+        "name": "Holy symbol",
+        "baselinePrice": 435,
+        "price": 326,
+        "deltaAbs": -109,
+        "deltaPct": -25.06,
+        "volume": 173
+      },
+      {
+        "itemId": 1438,
+        "name": "Air talisman",
+        "baselinePrice": 173,
+        "price": 130,
+        "deltaAbs": -43,
+        "deltaPct": -24.93,
+        "volume": 587
+      },
+      {
+        "itemId": 1017,
+        "name": "Wizard hat",
+        "baselinePrice": 319,
+        "price": 241,
+        "deltaAbs": -78,
+        "deltaPct": -24.61,
+        "volume": 149
+      },
+      {
+        "itemId": 24774,
+        "name": "Blood pint",
+        "baselinePrice": 70,
+        "price": 53,
+        "deltaAbs": -17,
+        "deltaPct": -24.29,
+        "volume": 7552
+      },
+      {
+        "itemId": 21488,
+        "name": "Mahogany seed",
+        "baselinePrice": 97,
+        "price": 74,
+        "deltaAbs": -22,
+        "deltaPct": -23.32,
+        "volume": 675
+      },
+      {
+        "itemId": 5968,
+        "name": "Tomatoes(5)",
+        "baselinePrice": 535,
+        "price": 413,
+        "deltaAbs": -122,
+        "deltaPct": -22.8,
+        "volume": 789
+      },
+      {
+        "itemId": 5291,
+        "name": "Guam seed",
+        "baselinePrice": 18,
+        "price": 14,
+        "deltaAbs": -4,
+        "deltaPct": -22.22,
+        "volume": 771
+      },
+      {
+        "itemId": 10147,
+        "name": "Red salamander",
+        "baselinePrice": 61,
+        "price": 48,
+        "deltaAbs": -13,
+        "deltaPct": -21.31,
+        "volume": 225
+      },
+      {
+        "itemId": 6034,
+        "name": "Supercompost",
+        "baselinePrice": 15,
+        "price": 12,
+        "deltaAbs": -3,
+        "deltaPct": -20.69,
+        "volume": 41524
+      },
+      {
+        "itemId": 7178,
+        "name": "Garden pie",
+        "baselinePrice": 73,
+        "price": 58,
+        "deltaAbs": -15,
+        "deltaPct": -20.55,
+        "volume": 108
+      },
+      {
+        "itemId": 7331,
+        "name": "Blue firelighter",
+        "baselinePrice": 89,
+        "price": 71,
+        "deltaAbs": -18,
+        "deltaPct": -20.22,
+        "volume": 560
+      },
+      {
+        "itemId": 12631,
+        "name": "Stamina potion(1)",
+        "baselinePrice": 1070,
+        "price": 855,
+        "deltaAbs": -215,
+        "deltaPct": -20.09,
+        "volume": 123
+      },
+      {
+        "itemId": 5106,
+        "name": "Poison ivy seed",
+        "baselinePrice": 23,
+        "price": 18,
+        "deltaAbs": -4,
+        "deltaPct": -20,
+        "volume": 102
+      },
+      {
+        "itemId": 2430,
+        "name": "Restore potion(4)",
+        "baselinePrice": 44,
+        "price": 36,
+        "deltaAbs": -8,
+        "deltaPct": -19.32,
+        "volume": 128
+      },
+      {
+        "itemId": 6333,
+        "name": "Teak logs",
+        "baselinePrice": 86,
+        "price": 69,
+        "deltaAbs": -16,
+        "deltaPct": -19.3,
+        "volume": 57668
+      },
+      {
+        "itemId": 9240,
+        "name": "Sapphire bolts (e)",
+        "baselinePrice": 27,
+        "price": 22,
+        "deltaAbs": -5,
+        "deltaPct": -18.52,
+        "volume": 2449
+      },
+      {
+        "itemId": 1069,
+        "name": "Steel platelegs",
+        "baselinePrice": 429,
+        "price": 350,
+        "deltaAbs": -79,
+        "deltaPct": -18.41,
+        "volume": 103
+      },
+      {
+        "itemId": 1823,
+        "name": "Waterskin(4)",
+        "baselinePrice": 221,
+        "price": 180,
+        "deltaAbs": -40,
+        "deltaPct": -18.37,
+        "volume": 442
+      },
+      {
+        "itemId": 5292,
+        "name": "Marrentill seed",
+        "baselinePrice": 34,
+        "price": 28,
+        "deltaAbs": -6,
+        "deltaPct": -17.65,
+        "volume": 209
+      },
+      {
+        "itemId": 1115,
+        "name": "Iron platebody",
+        "baselinePrice": 116,
+        "price": 96,
+        "deltaAbs": -20,
+        "deltaPct": -17.24,
+        "volume": 944
+      },
+      {
+        "itemId": 5100,
+        "name": "Limpwurt seed",
+        "baselinePrice": 18,
+        "price": 15,
+        "deltaAbs": -3,
+        "deltaPct": -17.14,
+        "volume": 2628
+      },
+      {
+        "itemId": 21146,
+        "name": "Necklace of passage(5)",
+        "baselinePrice": 1244,
+        "price": 1038,
+        "deltaAbs": -206,
+        "deltaPct": -16.6,
+        "volume": 495
+      },
+      {
+        "itemId": 1645,
+        "name": "Dragonstone ring",
+        "baselinePrice": 14323,
+        "price": 12009,
+        "deltaAbs": -2314,
+        "deltaPct": -16.16,
+        "volume": 79
+      },
+      {
+        "itemId": 5097,
+        "name": "Rosemary seed",
+        "baselinePrice": 31,
+        "price": 26,
+        "deltaAbs": -5,
+        "deltaPct": -16.13,
+        "volume": 1795
+      },
+      {
+        "itemId": 1095,
+        "name": "Leather chaps",
+        "baselinePrice": 13,
+        "price": 11,
+        "deltaAbs": -2,
+        "deltaPct": -16,
+        "volume": 1373
+      },
+      {
+        "itemId": 12410,
+        "name": "Iorwerth camp teleport",
+        "baselinePrice": 6420,
+        "price": 5427,
+        "deltaAbs": -993,
+        "deltaPct": -15.48,
+        "volume": 384
+      },
+      {
+        "itemId": 8790,
+        "name": "Bolt of cloth",
+        "baselinePrice": 490,
+        "price": 415,
+        "deltaAbs": -74,
+        "deltaPct": -15.22,
+        "volume": 271
+      },
+      {
+        "itemId": 805,
+        "name": "Rune thrownaxe",
+        "baselinePrice": 195,
+        "price": 166,
+        "deltaAbs": -29,
+        "deltaPct": -14.91,
+        "volume": 10697
+      },
+      {
+        "itemId": 5458,
+        "name": "Onions(10)",
+        "baselinePrice": 687,
+        "price": 586,
+        "deltaAbs": -100,
+        "deltaPct": -14.64,
+        "volume": 160
+      }
+    ],
+    "after24h": [
+      {
+        "itemId": 1785,
+        "name": "Glassblowing pipe",
+        "baselinePrice": 118,
+        "price": 1060,
+        "deltaAbs": 942,
+        "deltaPct": 797.88,
+        "volume": 82
+      },
+      {
+        "itemId": 11105,
+        "name": "Skills necklace(4)",
+        "baselinePrice": 12007,
+        "price": 40952,
+        "deltaAbs": 28945,
+        "deltaPct": 241.08,
+        "volume": 70
+      },
+      {
+        "itemId": 22949,
+        "name": "Battlefront teleport (tablet)",
+        "baselinePrice": 4239,
+        "price": 14022,
+        "deltaAbs": 9783,
+        "deltaPct": 230.79,
+        "volume": 218
+      },
+      {
+        "itemId": 5282,
+        "name": "Mushroom spore",
+        "baselinePrice": 66,
+        "price": 186,
+        "deltaAbs": 121,
+        "deltaPct": 183.97,
+        "volume": 166
+      },
+      {
+        "itemId": 5312,
+        "name": "Acorn",
+        "baselinePrice": 41,
+        "price": 97,
+        "deltaAbs": 56,
+        "deltaPct": 136.59,
+        "volume": 1530
+      },
+      {
+        "itemId": 5386,
+        "name": "Apples(5)",
+        "baselinePrice": 774,
+        "price": 1798,
+        "deltaAbs": 1025,
+        "deltaPct": 132.45,
+        "volume": 788
+      },
+      {
+        "itemId": 5313,
+        "name": "Willow seed",
+        "baselinePrice": 32,
+        "price": 70,
+        "deltaAbs": 39,
+        "deltaPct": 122.22,
+        "volume": 806
+      },
+      {
+        "itemId": 6328,
+        "name": "Snakeskin boots",
+        "baselinePrice": 188,
+        "price": 411,
+        "deltaAbs": 223,
+        "deltaPct": 118.35,
+        "volume": 314
+      },
+      {
+        "itemId": 11065,
+        "name": "Bracelet mould",
+        "baselinePrice": 415,
+        "price": 900,
+        "deltaAbs": 486,
+        "deltaPct": 117.13,
+        "volume": 85
+      },
+      {
+        "itemId": 1075,
+        "name": "Bronze platelegs",
+        "baselinePrice": 62,
+        "price": 133,
+        "deltaAbs": 72,
+        "deltaPct": 116.26,
+        "volume": 131
+      },
+      {
+        "itemId": 10149,
+        "name": "Swamp lizard",
+        "baselinePrice": 64,
+        "price": 135,
+        "deltaAbs": 71,
+        "deltaPct": 111.81,
+        "volume": 84
+      },
+      {
+        "itemId": 1217,
+        "name": "Black dagger",
+        "baselinePrice": 152,
+        "price": 313,
+        "deltaAbs": 161,
+        "deltaPct": 105.92,
+        "volume": 100
+      },
+      {
+        "itemId": 10087,
+        "name": "Stripy feather",
+        "baselinePrice": 20,
+        "price": 40,
+        "deltaAbs": 21,
+        "deltaPct": 105.13,
+        "volume": 4062
+      },
+      {
+        "itemId": 1205,
+        "name": "Bronze dagger",
+        "baselinePrice": 52,
+        "price": 102,
+        "deltaAbs": 50,
+        "deltaPct": 95.19,
+        "volume": 1641
+      },
+      {
+        "itemId": 1019,
+        "name": "Black cape",
+        "baselinePrice": 362,
+        "price": 687,
+        "deltaAbs": 326,
+        "deltaPct": 90.04,
+        "volume": 64
+      },
+      {
+        "itemId": 4161,
+        "name": "Bag of salt",
+        "baselinePrice": 23,
+        "price": 42,
+        "deltaAbs": 20,
+        "deltaPct": 86.67,
+        "volume": 8150
+      },
+      {
+        "itemId": 12407,
+        "name": "Pest control teleport",
+        "baselinePrice": 428,
+        "price": 744,
+        "deltaAbs": 317,
+        "deltaPct": 74.04,
+        "volume": 170
+      },
+      {
+        "itemId": 10973,
+        "name": "Light orb",
+        "baselinePrice": 387,
+        "price": 636,
+        "deltaAbs": 249,
+        "deltaPct": 64.21,
+        "volume": 573
+      },
+      {
+        "itemId": 5100,
+        "name": "Limpwurt seed",
+        "baselinePrice": 18,
+        "price": 28,
+        "deltaAbs": 11,
+        "deltaPct": 60,
+        "volume": 420
+      },
+      {
+        "itemId": 10083,
+        "name": "Red spiky vambraces",
+        "baselinePrice": 1803,
+        "price": 2873,
+        "deltaAbs": 1070,
+        "deltaPct": 59.35,
+        "volume": 69
+      },
+      {
+        "itemId": 2142,
+        "name": "Cooked meat",
+        "baselinePrice": 44,
+        "price": 69,
+        "deltaAbs": 26,
+        "deltaPct": 58.62,
+        "volume": 64
+      },
+      {
+        "itemId": 567,
+        "name": "Unpowered orb",
+        "baselinePrice": 35,
+        "price": 54,
+        "deltaAbs": 19,
+        "deltaPct": 54.29,
+        "volume": 15549
+      },
+      {
+        "itemId": 91,
+        "name": "Guam potion (unf)",
+        "baselinePrice": 519,
+        "price": 780,
+        "deltaAbs": 261,
+        "deltaPct": 50.34,
+        "volume": 17595
+      },
+      {
+        "itemId": 579,
+        "name": "Blue wizard hat",
+        "baselinePrice": 349,
+        "price": 521,
+        "deltaAbs": 172,
+        "deltaPct": 49.14,
+        "volume": 83
+      },
+      {
+        "itemId": 10125,
+        "name": "Spotted kebbit fur",
+        "baselinePrice": 54,
+        "price": 80,
+        "deltaAbs": 26,
+        "deltaPct": 48.6,
+        "volume": 72
+      },
+      {
+        "itemId": 1277,
+        "name": "Bronze sword",
+        "baselinePrice": 45,
+        "price": 66,
+        "deltaAbs": 22,
+        "deltaPct": 48.31,
+        "volume": 387
+      },
+      {
+        "itemId": 1955,
+        "name": "Cooking apple",
+        "baselinePrice": 34,
+        "price": 50,
+        "deltaAbs": 16,
+        "deltaPct": 47.76,
+        "volume": 3390
+      },
+      {
+        "itemId": 1321,
+        "name": "Bronze scimitar",
+        "baselinePrice": 102,
+        "price": 150,
+        "deltaAbs": 48,
+        "deltaPct": 47.06,
+        "volume": 258
+      },
+      {
+        "itemId": 1540,
+        "name": "Anti-dragon shield",
+        "baselinePrice": 106,
+        "price": 152,
+        "deltaAbs": 46,
+        "deltaPct": 43.6,
+        "volume": 146
+      },
+      {
+        "itemId": 845,
+        "name": "Oak longbow",
+        "baselinePrice": 37,
+        "price": 53,
+        "deltaAbs": 16,
+        "deltaPct": 43.24,
+        "volume": 63
+      },
+      {
+        "itemId": 12782,
+        "name": "Senntisten teleport (tablet)",
+        "baselinePrice": 1041,
+        "price": 1490,
+        "deltaAbs": 449,
+        "deltaPct": 43.13,
+        "volume": 141
+      },
+      {
+        "itemId": 1171,
+        "name": "Wooden shield",
+        "baselinePrice": 142,
+        "price": 203,
+        "deltaAbs": 61,
+        "deltaPct": 43.11,
+        "volume": 143
+      },
+      {
+        "itemId": 2309,
+        "name": "Bread",
+        "baselinePrice": 93,
+        "price": 126,
+        "deltaAbs": 34,
+        "deltaPct": 36.22,
+        "volume": 117
+      },
+      {
+        "itemId": 171,
+        "name": "Ranging potion(2)",
+        "baselinePrice": 753,
+        "price": 1006,
+        "deltaAbs": 253,
+        "deltaPct": 33.62,
+        "volume": 161
+      },
+      {
+        "itemId": 1137,
+        "name": "Iron med helm",
+        "baselinePrice": 47,
+        "price": 62,
+        "deltaAbs": 15,
+        "deltaPct": 32.26,
+        "volume": 140
+      },
+      {
+        "itemId": 1061,
+        "name": "Leather boots",
+        "baselinePrice": 55,
+        "price": 72,
+        "deltaAbs": 17,
+        "deltaPct": 30,
+        "volume": 313
+      },
+      {
+        "itemId": 351,
+        "name": "Pike",
+        "baselinePrice": 31,
+        "price": 40,
+        "deltaAbs": 9,
+        "deltaPct": 29.03,
+        "volume": 221
+      },
+      {
+        "itemId": 6032,
+        "name": "Compost",
+        "baselinePrice": 20,
+        "price": 25,
+        "deltaAbs": 6,
+        "deltaPct": 28.21,
+        "volume": 2080
+      },
+      {
+        "itemId": 1985,
+        "name": "Cheese",
+        "baselinePrice": 52,
+        "price": 66,
+        "deltaAbs": 14,
+        "deltaPct": 26.92,
+        "volume": 423
+      },
+      {
+        "itemId": 1611,
+        "name": "Jade",
+        "baselinePrice": 230,
+        "price": 288,
+        "deltaAbs": 58,
+        "deltaPct": 25,
+        "volume": 1594
+      },
+      {
+        "itemId": 5626,
+        "name": "Adamant arrow(p++)",
+        "baselinePrice": 12,
+        "price": 15,
+        "deltaAbs": 3,
+        "deltaPct": 25,
+        "volume": 1401
+      },
+      {
+        "itemId": 1351,
+        "name": "Bronze axe",
+        "baselinePrice": 84,
+        "price": 104,
+        "deltaAbs": 21,
+        "deltaPct": 24.55,
+        "volume": 939
+      },
+      {
+        "itemId": 1933,
+        "name": "Pot of flour",
+        "baselinePrice": 76,
+        "price": 93,
+        "deltaAbs": 17,
+        "deltaPct": 22.52,
+        "volume": 224
+      },
+      {
+        "itemId": 327,
+        "name": "Raw sardine",
+        "baselinePrice": 24,
+        "price": 29,
+        "deltaAbs": 5,
+        "deltaPct": 20.83,
+        "volume": 1232
+      },
+      {
+        "itemId": 5370,
+        "name": "Oak sapling",
+        "baselinePrice": 235,
+        "price": 283,
+        "deltaAbs": 48,
+        "deltaPct": 20.47,
+        "volume": 311
+      },
+      {
+        "itemId": 5970,
+        "name": "Curry leaf",
+        "baselinePrice": 50,
+        "price": 60,
+        "deltaAbs": 10,
+        "deltaPct": 20.2,
+        "volume": 1125
+      },
+      {
+        "itemId": 13387,
+        "name": "Xerician top",
+        "baselinePrice": 3119,
+        "price": 3742,
+        "deltaAbs": 623,
+        "deltaPct": 19.98,
+        "volume": 117
+      },
+      {
+        "itemId": 28824,
+        "name": "Civitas illa fortis teleport",
+        "baselinePrice": 657,
+        "price": 788,
+        "deltaAbs": 131,
+        "deltaPct": 19.86,
+        "volume": 889
+      },
+      {
+        "itemId": 31441,
+        "name": "Summon boat",
+        "baselinePrice": 761,
+        "price": 908,
+        "deltaAbs": 148,
+        "deltaPct": 19.4,
+        "volume": 59
+      },
+      {
+        "itemId": 5298,
+        "name": "Avantoe seed",
+        "baselinePrice": 258,
+        "price": 307,
+        "deltaAbs": 50,
+        "deltaPct": 19.22,
+        "volume": 490
+      },
+      {
+        "itemId": 2171,
+        "name": "Gianne dough",
+        "baselinePrice": 30,
+        "price": 11,
+        "deltaAbs": -19,
+        "deltaPct": -64.41,
+        "volume": 101
+      },
+      {
+        "itemId": 7178,
+        "name": "Garden pie",
+        "baselinePrice": 73,
+        "price": 30,
+        "deltaAbs": -43,
+        "deltaPct": -58.9,
+        "volume": 289
+      },
+      {
+        "itemId": 1203,
+        "name": "Iron dagger",
+        "baselinePrice": 120,
+        "price": 55,
+        "deltaAbs": -65,
+        "deltaPct": -54.58,
+        "volume": 87
+      },
+      {
+        "itemId": 5287,
+        "name": "Pineapple seed",
+        "baselinePrice": 129,
+        "price": 62,
+        "deltaAbs": -67,
+        "deltaPct": -51.94,
+        "volume": 287
+      },
+      {
+        "itemId": 1103,
+        "name": "Bronze chainbody",
+        "baselinePrice": 54,
+        "price": 26,
+        "deltaAbs": -27,
+        "deltaPct": -51.4,
+        "volume": 171
+      },
+      {
+        "itemId": 353,
+        "name": "Raw mackerel",
+        "baselinePrice": 24,
+        "price": 12,
+        "deltaAbs": -12,
+        "deltaPct": -50,
+        "volume": 332
+      },
+      {
+        "itemId": 10148,
+        "name": "Black salamander",
+        "baselinePrice": 425,
+        "price": 235,
+        "deltaAbs": -190,
+        "deltaPct": -44.71,
+        "volume": 56
+      },
+      {
+        "itemId": 1295,
+        "name": "Steel longsword",
+        "baselinePrice": 175,
+        "price": 104,
+        "deltaAbs": -70,
+        "deltaPct": -40.4,
+        "volume": 249
+      },
+      {
+        "itemId": 1095,
+        "name": "Leather chaps",
+        "baselinePrice": 13,
+        "price": 8,
+        "deltaAbs": -5,
+        "deltaPct": -40,
+        "volume": 2392
+      },
+      {
+        "itemId": 1169,
+        "name": "Coif",
+        "baselinePrice": 69,
+        "price": 42,
+        "deltaAbs": -27,
+        "deltaPct": -39.13,
+        "volume": 697
+      },
+      {
+        "itemId": 5478,
+        "name": "Cabbages(10)",
+        "baselinePrice": 1209,
+        "price": 751,
+        "deltaAbs": -457,
+        "deltaPct": -37.86,
+        "volume": 82
+      },
+      {
+        "itemId": 5294,
+        "name": "Harralander seed",
+        "baselinePrice": 39,
+        "price": 26,
+        "deltaAbs": -13,
+        "deltaPct": -34.62,
+        "volume": 210
+      },
+      {
+        "itemId": 29307,
+        "name": "Quetzal feed",
+        "baselinePrice": 2233,
+        "price": 1471,
+        "deltaAbs": -762,
+        "deltaPct": -34.12,
+        "volume": 1076
+      },
+      {
+        "itemId": 12631,
+        "name": "Stamina potion(1)",
+        "baselinePrice": 1070,
+        "price": 731,
+        "deltaAbs": -339,
+        "deltaPct": -31.73,
+        "volume": 179
+      },
+      {
+        "itemId": 5098,
+        "name": "Nasturtium seed",
+        "baselinePrice": 23,
+        "price": 16,
+        "deltaAbs": -7,
+        "deltaPct": -31.11,
+        "volume": 351
+      },
+      {
+        "itemId": 3032,
+        "name": "Agility potion(4)",
+        "baselinePrice": 261,
+        "price": 180,
+        "deltaAbs": -80,
+        "deltaPct": -30.9,
+        "volume": 159
+      },
+      {
+        "itemId": 9240,
+        "name": "Sapphire bolts (e)",
+        "baselinePrice": 27,
+        "price": 19,
+        "deltaAbs": -8,
+        "deltaPct": -29.63,
+        "volume": 14800
+      },
+      {
+        "itemId": 6004,
+        "name": "Mushroom",
+        "baselinePrice": 234,
+        "price": 165,
+        "deltaAbs": -69,
+        "deltaPct": -29.49,
+        "volume": 213
+      },
+      {
+        "itemId": 1063,
+        "name": "Leather vambraces",
+        "baselinePrice": 29,
+        "price": 21,
+        "deltaAbs": -8,
+        "deltaPct": -29.31,
+        "volume": 379
+      },
+      {
+        "itemId": 303,
+        "name": "Small fishing net",
+        "baselinePrice": 138,
+        "price": 99,
+        "deltaAbs": -39,
+        "deltaPct": -28.62,
+        "volume": 98
+      },
+      {
+        "itemId": 1823,
+        "name": "Waterskin(4)",
+        "baselinePrice": 221,
+        "price": 158,
+        "deltaAbs": -63,
+        "deltaPct": -28.57,
+        "volume": 425
+      },
+      {
+        "itemId": 24740,
+        "name": "Strange old lockpick (full)",
+        "baselinePrice": 27132,
+        "price": 19450,
+        "deltaAbs": -7682,
+        "deltaPct": -28.31,
+        "volume": 109
+      },
+      {
+        "itemId": 1065,
+        "name": "Green d'hide vambraces",
+        "baselinePrice": 1986,
+        "price": 1464,
+        "deltaAbs": -522,
+        "deltaPct": -26.28,
+        "volume": 285
+      },
+      {
+        "itemId": 805,
+        "name": "Rune thrownaxe",
+        "baselinePrice": 195,
+        "price": 144,
+        "deltaAbs": -50,
+        "deltaPct": -25.96,
+        "volume": 3623
+      },
+      {
+        "itemId": 1645,
+        "name": "Dragonstone ring",
+        "baselinePrice": 14323,
+        "price": 10664,
+        "deltaAbs": -3659,
+        "deltaPct": -25.55,
+        "volume": 50
+      },
+      {
+        "itemId": 21488,
+        "name": "Mahogany seed",
+        "baselinePrice": 97,
+        "price": 73,
+        "deltaAbs": -23,
+        "deltaPct": -24.35,
+        "volume": 737
+      },
+      {
+        "itemId": 32011,
+        "name": "Adamant keel parts",
+        "baselinePrice": 8450,
+        "price": 6961,
+        "deltaAbs": -1489,
+        "deltaPct": -17.62,
+        "volume": 644
+      },
+      {
+        "itemId": 5986,
+        "name": "Sweetcorn",
+        "baselinePrice": 68,
+        "price": 56,
+        "deltaAbs": -11,
+        "deltaPct": -17.04,
+        "volume": 1018
+      },
+      {
+        "itemId": 31970,
+        "name": "Teak repair kit",
+        "baselinePrice": 457,
+        "price": 380,
+        "deltaAbs": -77,
+        "deltaPct": -16.85,
+        "volume": 18376
+      },
+      {
+        "itemId": 23721,
+        "name": "Divine super defence potion(4)",
+        "baselinePrice": 8469,
+        "price": 7059,
+        "deltaAbs": -1409,
+        "deltaPct": -16.64,
+        "volume": 59
+      },
+      {
+        "itemId": 21622,
+        "name": "Volcanic ash",
+        "baselinePrice": 107,
+        "price": 90,
+        "deltaAbs": -17,
+        "deltaPct": -16.36,
+        "volume": 53481
+      },
+      {
+        "itemId": 1777,
+        "name": "Bow string",
+        "baselinePrice": 148,
+        "price": 124,
+        "deltaAbs": -24,
+        "deltaPct": -16.27,
+        "volume": 225428
+      },
+      {
+        "itemId": 34631,
+        "name": "Item 34631",
+        "baselinePrice": 750,
+        "price": 630,
+        "deltaAbs": -120,
+        "deltaPct": -16.07,
+        "volume": 314
+      },
+      {
+        "itemId": 24585,
+        "name": "Looting bag note",
+        "baselinePrice": 82015,
+        "price": 68842,
+        "deltaAbs": -13173,
+        "deltaPct": -16.06,
+        "volume": 339
+      },
+      {
+        "itemId": 1157,
+        "name": "Steel full helm",
+        "baselinePrice": 112,
+        "price": 94,
+        "deltaAbs": -17,
+        "deltaPct": -15.7,
+        "volume": 203
+      },
+      {
+        "itemId": 10115,
+        "name": "Dark kebbit fur",
+        "baselinePrice": 90,
+        "price": 76,
+        "deltaAbs": -14,
+        "deltaPct": -15.64,
+        "volume": 643
+      },
+      {
+        "itemId": 23742,
+        "name": "Divine ranging potion(1)",
+        "baselinePrice": 1659,
+        "price": 1409,
+        "deltaAbs": -250,
+        "deltaPct": -15.07,
+        "volume": 468
+      },
+      {
+        "itemId": 1353,
+        "name": "Steel axe",
+        "baselinePrice": 200,
+        "price": 170,
+        "deltaAbs": -30,
+        "deltaPct": -15.04,
+        "volume": 262
+      },
+      {
+        "itemId": 2128,
+        "name": "Equa leaves",
+        "baselinePrice": 1383,
+        "price": 1181,
+        "deltaAbs": -202,
+        "deltaPct": -14.61,
+        "volume": 56
+      },
+      {
+        "itemId": 12411,
+        "name": "Mos le'harmless teleport",
+        "baselinePrice": 932,
+        "price": 798,
+        "deltaAbs": -134,
+        "deltaPct": -14.38,
+        "volume": 160
+      },
+      {
+        "itemId": 1438,
+        "name": "Air talisman",
+        "baselinePrice": 173,
+        "price": 148,
+        "deltaAbs": -24,
+        "deltaPct": -14.2,
+        "volume": 367
+      },
+      {
+        "itemId": 31910,
+        "name": "Mithril cannonball",
+        "baselinePrice": 168,
+        "price": 145,
+        "deltaAbs": -23,
+        "deltaPct": -13.73,
+        "volume": 6850
+      },
+      {
+        "itemId": 12404,
+        "name": "Feldip hills teleport",
+        "baselinePrice": 712,
+        "price": 616,
+        "deltaAbs": -96,
+        "deltaPct": -13.48,
+        "volume": 128
+      },
+      {
+        "itemId": 21146,
+        "name": "Necklace of passage(5)",
+        "baselinePrice": 1244,
+        "price": 1077,
+        "deltaAbs": -167,
+        "deltaPct": -13.42,
+        "volume": 411
+      },
+      {
+        "itemId": 869,
+        "name": "Black knife",
+        "baselinePrice": 42,
+        "price": 36,
+        "deltaAbs": -5,
+        "deltaPct": -13.25,
+        "volume": 1577
+      },
+      {
+        "itemId": 41,
+        "name": "Steel arrowtips",
+        "baselinePrice": 31,
+        "price": 27,
+        "deltaAbs": -4,
+        "deltaPct": -13.11,
+        "volume": 103658
+      },
+      {
+        "itemId": 825,
+        "name": "Bronze javelin",
+        "baselinePrice": 12,
+        "price": 10,
+        "deltaAbs": -1,
+        "deltaPct": -13.04,
+        "volume": 4699
+      },
+      {
+        "itemId": 1925,
+        "name": "Bucket",
+        "baselinePrice": 12,
+        "price": 10,
+        "deltaAbs": -1,
+        "deltaPct": -13.04,
+        "volume": 199788
+      },
+      {
+        "itemId": 365,
+        "name": "Bass",
+        "baselinePrice": 43,
+        "price": 38,
+        "deltaAbs": -5,
+        "deltaPct": -12.79,
+        "volume": 2317
+      },
+      {
+        "itemId": 5998,
+        "name": "Yanillian hops",
+        "baselinePrice": 744,
+        "price": 650,
+        "deltaAbs": -94,
+        "deltaPct": -12.63,
+        "volume": 4522
+      }
+    ]
+  }
+}
